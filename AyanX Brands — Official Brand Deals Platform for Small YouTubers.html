@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AyanX Brands — Brand Deals for Small YouTubers</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            panel: '#141419',
+            gold: {
+              300: '#fcd34d',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #09090b;
+      color: #f4f4f5;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .gold-radial {
+      background: radial-gradient(circle at 16% 18%, rgba(245, 158, 11, 0.16), transparent 45%),
+                  radial-gradient(circle at 84% 24%, rgba(251, 191, 36, 0.11), transparent 48%),
+                  radial-gradient(circle at 50% 92%, rgba(217, 119, 6, 0.12), transparent 55%);
+    }
+
+    .editorial-card {
+      background: rgba(20, 20, 25, 0.84);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(251, 191, 36, 0.16);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #fde68a 0%, #fbbf24 52%, #d97706 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-500/30 selection:text-amber-200 overflow-x-hidden">
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 hidden max-w-sm rounded-2xl bg-zinc-900 border border-amber-400/50 px-4 py-3 text-xs sm:text-sm font-medium text-amber-200 shadow-2xl">
+    Copied to clipboard!
+  </div>
+
+  <!-- 1. HEADER & HERO -->
+  <header class="sticky top-0 z-40 editorial-card border-b border-amber-500/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <!-- Official Brand Title -->
+      <a href="#top" class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 text-zinc-950 font-extrabold text-base sm:text-lg flex items-center justify-center shadow-lg shadow-amber-500/20 shrink-0">
+          AX
+        </div>
+        <div class="truncate">
+          <div class="font-display font-bold text-sm sm:text-lg text-white truncate">
+            AyanX <span class="text-amber-400">Brands</span>
+          </div>
+          <div class="text-[11px] sm:text-xs text-zinc-400 truncate">
+            Founded by Ayan Riyaj Mahat
+          </div>
+        </div>
+      </a>
+
+      <!-- Navigation -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-300">
+        <a href="#what-we-do" class="hover:text-amber-300 transition-colors">What We Do</a>
+        <a href="#how-it-works" class="hover:text-amber-300 transition-colors">How It Works</a>
+        <a href="#inquiry" class="hover:text-amber-300 transition-colors">Deal Inquiry</a>
+        <a href="#contact" class="hover:text-amber-300 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Header CTA -->
+      <a href="#inquiry" class="px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-zinc-950 font-bold text-xs sm:text-sm shadow-md shadow-amber-500/20 transition-all shrink-0">
+        Get Brand Deals
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative gold-radial pt-12 pb-16 sm:pt-20 sm:pb-24 border-b border-zinc-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-medium">
+              <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+              <span>Official Platform • AyanX Brands</span>
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight leading-[1.14] text-white">
+              Bringing <span class="gold-gradient-text">Brand Deals</span> to Small YouTubers
+            </h1>
+
+            <p class="text-zinc-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+              <strong class="text-white">AyanX Brands</strong>, founded by <strong class="text-amber-300">Ayan Riyaj Mahat</strong>, connects small YouTubers with real brand deals. We reach out to growing channels directly and give small YouTubers who want sponsorships an easy way to connect with us.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <a href="#inquiry" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-zinc-950 font-bold text-sm sm:text-base text-center shadow-lg shadow-amber-500/20 transition-all">
+                Request Brand Deals
+              </a>
+              <a href="#contact" class="px-6 py-3.5 rounded-2xl editorial-card hover:border-amber-400/50 text-amber-200 font-semibold text-sm sm:text-base text-center transition-all">
+                Contact AyanX Brands
+              </a>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 sm:gap-4 pt-3">
+              <div class="rounded-2xl editorial-card p-3.5 sm:p-4">
+                <div class="text-amber-400 font-extrabold text-base sm:text-xl">Small YT</div>
+                <div class="text-[11px] sm:text-xs text-zinc-400 mt-0.5">Built for small channels</div>
+              </div>
+              <div class="rounded-2xl editorial-card p-3.5 sm:p-4">
+                <div class="text-amber-400 font-extrabold text-base sm:text-xl">Outreach</div>
+                <div class="text-[11px] sm:text-xs text-zinc-400 mt-0.5">Proactive &amp; inbound</div>
+              </div>
+              <div class="rounded-2xl editorial-card p-3.5 sm:p-4">
+                <div class="text-amber-400 font-extrabold text-base sm:text-xl">Direct</div>
+                <div class="text-[11px] sm:text-xs text-zinc-400 mt-0.5">Clear sponsorship flow</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Editorial Summary Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-3xl editorial-card p-6 sm:p-7 shadow-2xl shadow-black/60 space-y-5">
+              <div class="flex items-center gap-4 border-b border-zinc-800 pb-5">
+                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 text-zinc-950 font-extrabold text-xl flex items-center justify-center shrink-0">
+                  AX
+                </div>
+                <div class="min-w-0">
+                  <span class="text-[11px] uppercase tracking-wider text-amber-400 font-semibold">Official Brand</span>
+                  <h2 class="font-display font-bold text-lg sm:text-xl text-white truncate">AyanX Brands</h2>
+                  <p class="text-xs sm:text-sm text-zinc-400 truncate">Founder: Ayan Riyaj Mahat</p>
+                </div>
+              </div>
+
+              <div class="space-y-3 text-sm">
+                <div class="flex items-start gap-3">
+                  <span class="text-amber-400 font-bold mt-0.5">01</span>
+                  <p class="text-zinc-300 leading-relaxed">
+                    Dedicated to bringing <strong class="text-white">brand deals</strong> to small and growing YouTubers.
+                  </p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="text-amber-400 font-bold mt-0.5">02</span>
+                  <p class="text-zinc-300 leading-relaxed">
+                    We reach out to small creators directly and welcome inbound requests from YouTubers seeking sponsorships.
+                  </p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="text-amber-400 font-bold mt-0.5">03</span>
+                  <p class="text-zinc-300 leading-relaxed">
+                    Focused on matching small channels with relevant sponsorship opportunities.
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-zinc-800 space-y-2 text-xs sm:text-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-zinc-400">Email:</span>
+                  <a href="mailto:ayanriyajmahat@gmail.com" class="text-amber-300 hover:text-amber-200 font-medium break-all text-right">
+                    ayanriyajmahat@gmail.com
+                  </a>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-zinc-400">Phone / WhatsApp:</span>
+                  <a href="tel:9420408620" class="text-amber-300 hover:text-amber-200 font-semibold">
+                    9420408620
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WHAT WE DO (BRAND DEALS FOR SMALL YOUTUBERS) -->
+    <section id="what-we-do" class="py-16 sm:py-24 border-b border-zinc-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 space-y-2.5">
+          <span class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-amber-400">
+            What We Do
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+            Brand Deals for Small YouTubers
+          </h2>
+          <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
+            Small YouTubers often miss out on sponsorships. AyanX Brands bridges that gap through active creator outreach and direct connection.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="rounded-2xl editorial-card p-6 sm:p-7 space-y-3.5">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 text-amber-300 font-extrabold flex items-center justify-center text-sm">
+              01
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-white">
+              Reaching Out to Small YouTubers
+            </h3>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              AyanX Brands actively identifies and contacts small YouTubers across different niches so growing channels can access real brand deals.
+            </p>
+          </article>
+
+          <article class="rounded-2xl editorial-card p-6 sm:p-7 space-y-3.5">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 text-amber-300 font-extrabold flex items-center justify-center text-sm">
+              02
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-white">
+              Direct Connection for Creators
+            </h3>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              Small YouTubers who are looking for brand deals can reach out directly to AyanX Brands by email, WhatsApp, Instagram, or the inquiry form.
+            </p>
+          </article>
+
+          <article class="rounded-2xl editorial-card p-6 sm:p-7 space-y-3.5">
+            <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 text-amber-300 font-extrabold flex items-center justify-center text-sm">
+              03
+            </div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-white">
+              Sponsorship Opportunities for Growing Channels
+            </h3>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              We focus on aligning sponsorship opportunities with a creator’s content style, audience, and channel growth goals.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HOW IT WORKS -->
+    <section id="how-it-works" class="py-16 sm:py-24 border-b border-zinc-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 space-y-2.5">
+          <span class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-amber-400">
+            How It Works
+          </span>
+          <h2 class="font-display text-2xl sm:text-4xl font-bold text-white">
+            Simple 3-Step Flow for Small YouTubers
+          </h2>
+          <p class="text-zinc-400 text-sm sm:text-base leading-relaxed">
+            A straightforward process designed to get small YouTubers connected to brand deals without unnecessary complexity.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-2xl editorial-card p-6 sm:p-7 space-y-3">
+            <div class="text-xs font-bold uppercase tracking-wider text-amber-400">Step 1</div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-white">
+              Connect with AyanX Brands
+            </h3>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              Respond when AyanX Brands reaches out to your channel, or submit your details directly to start the conversation.
+            </p>
+          </div>
+
+          <div class="rounded-2xl editorial-card p-6 sm:p-7 space-y-3">
+            <div class="text-xs font-bold uppercase tracking-wider text-amber-400">Step 2</div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-white">
+              Share Channel &amp; Audience Details
+            </h3>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              Share your YouTube channel link, content niche, subscriber range, and preferred contact method so we understand your channel.
+            </p>
+          </div>
+
+          <div class="rounded-2xl editorial-card p-6 sm:p-7 space-y-3">
+            <div class="text-xs font-bold uppercase tracking-wider text-amber-400">Step 3</div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-white">
+              Get Matched with Brand Deals
+            </h3>
+            <p class="text-zinc-300 text-sm leading-relaxed">
+              Review relevant sponsorship opportunities, align on deliverables, and move forward with brand deals suited to your channel.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CREATOR DEAL INQUIRY FORM & 5. OFFICIAL CONTACT SECTION -->
+    <section id="inquiry" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+          <!-- 4. Creator Deal Inquiry Form -->
+          <div class="lg:col-span-7">
+            <div class="rounded-3xl editorial-card p-6 sm:p-8 shadow-2xl shadow-black/50">
+              <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">
+                Creator Deal Inquiry Form
+              </span>
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mt-1">
+                Apply for Brand Deals
+              </h2>
+              <p class="text-xs sm:text-sm text-zinc-400 mt-1.5 mb-6">
+                Are you a small YouTuber looking for brand deals? Fill out your details below to submit your sponsorship request to AyanX Brands.
+              </p>
+
+              <form id="deal-inquiry-form" class="space-y-4" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="creator-name" class="block text-xs sm:text-sm font-medium text-zinc-200 mb-1.5">
+                      Name *
+                    </label>
+                    <input id="creator-name" name="creatorName" type="text" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl bg-zinc-950/90 border border-zinc-700/90 focus:border-amber-400 focus:outline-none text-sm text-white placeholder-zinc-500" />
+                  </div>
+
+                  <div>
+                    <label for="creator-contact" class="block text-xs sm:text-sm font-medium text-zinc-200 mb-1.5">
+                      Email or WhatsApp *
+                    </label>
+                    <input id="creator-contact" name="creatorContact" type="text" required placeholder="you@example.com or WhatsApp number" class="w-full px-4 py-3 rounded-xl bg-zinc-950/90 border border-zinc-700/90 focus:border-amber-400 focus:outline-none text-sm text-white placeholder-zinc-500" />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="creator-channel" class="block text-xs sm:text-sm font-medium text-zinc-200 mb-1.5">
+                      YouTube Channel Name / Link *
+                    </label>
+                    <input id="creator-channel" name="creatorChannel" type="text" required placeholder="Channel name or https://youtube.com/@..." class="w-full px-4 py-3 rounded-xl bg-zinc-950/90 border border-zinc-700/90 focus:border-amber-400 focus:outline-none text-sm text-white placeholder-zinc-500" />
+                  </div>
+
+                  <div>
+                    <label for="creator-niche-sub" class="block text-xs sm:text-sm font-medium text-zinc-200 mb-1.5">
+                      Niche / Subscriber Range *
+                    </label>
+                    <input id="creator-niche-sub" name="creatorNicheSub" type="text" required placeholder="e.g., Tech • 5K–25K subscribers" class="w-full px-4 py-3 rounded-xl bg-zinc-950/90 border border-zinc-700/90 focus:border-amber-400 focus:outline-none text-sm text-white placeholder-zinc-500" />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="creator-message" class="block text-xs sm:text-sm font-medium text-zinc-200 mb-1.5">
+                    Additional Notes (Optional)
+                  </label>
+                  <textarea id="creator-message" name="creatorMessage" rows="3" placeholder="Share average views, language, or the type of brand deals you are looking for..." class="w-full px-4 py-3 rounded-xl bg-zinc-950/90 border border-zinc-700/90 focus:border-amber-400 focus:outline-none text-sm text-white placeholder-zinc-500 resize-y"></textarea>
+                </div>
+
+                <div id="form-error" class="hidden rounded-xl bg-rose-500/10 border border-rose-500/30 px-4 py-3 text-xs sm:text-sm text-rose-200"></div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                  <button type="submit" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-zinc-950 font-bold text-sm sm:text-base shadow-lg shadow-amber-500/20 transition-all">
+                    Submit Deal Request
+                  </button>
+                  <button id="send-whatsapp-btn" type="button" class="px-5 py-3.5 rounded-2xl bg-zinc-800 hover:bg-zinc-700 text-amber-200 border border-amber-400/30 font-semibold text-xs sm:text-sm transition-all">
+                    Send via WhatsApp
+                  </button>
+                </div>
+              </form>
+
+              <!-- Instant Confirmation Feedback -->
+              <div id="form-confirmation" class="hidden mt-5 rounded-2xl bg-emerald-500/10 border border-emerald-400/35 p-4 sm:p-5 text-emerald-100 space-y-2.5">
+                <div class="font-bold text-emerald-300 text-sm sm:text-base">
+                  Brand deal inquiry submitted!
+                </div>
+                <p id="confirmation-summary" class="text-xs sm:text-sm text-emerald-100/90 leading-relaxed"></p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <button id="copy-inquiry-btn" type="button" class="px-3 py-1.5 rounded-lg bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-200 text-xs font-semibold transition-colors">
+                    Copy Inquiry Summary
+                  </button>
+                  <a id="wa-inquiry-link" href="https://wa.me/919420408620" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-emerald-400 text-zinc-950 text-xs font-bold transition-colors">
+                    Open WhatsApp
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. OFFICIAL CONTACT SECTION -->
+          <div id="contact" class="lg:col-span-5 space-y-5">
+            <div class="space-y-1.5">
+              <span class="text-xs sm:text-sm font-semibold uppercase tracking-wider text-amber-400">
+                Official Contact
+              </span>
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+                Reach AyanX Brands
+              </h2>
+              <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                Connect directly with Ayan Riyaj Mahat for small YouTuber brand deals and sponsorship inquiries.
+              </p>
+            </div>
+
+            <!-- Email Card -->
+            <div class="rounded-2xl editorial-card p-5 space-y-2.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Email</span>
+                <button type="button" data-copy="ayanriyajmahat@gmail.com" data-label="Email" class="copy-btn px-3 py-1 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-400/30 text-xs font-semibold transition-colors">
+                  Copy
+                </button>
+              </div>
+              <a href="mailto:ayanriyajmahat@gmail.com" class="block text-sm sm:text-base font-bold text-white hover:text-amber-300 transition-colors break-all">
+                ayanriyajmahat@gmail.com
+              </a>
+            </div>
+
+            <!-- Phone / WhatsApp Card -->
+            <div class="rounded-2xl editorial-card p-5 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Phone / WhatsApp</span>
+                <button type="button" data-copy="9420408620" data-label="Phone / WhatsApp" class="copy-btn px-3 py-1 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-400/30 text-xs font-semibold transition-colors">
+                  Copy
+                </button>
+              </div>
+              <div class="text-lg sm:text-xl font-extrabold text-white tracking-wide">
+                9420408620
+              </div>
+              <div class="flex flex-wrap gap-2.5 pt-1">
+                <a href="tel:9420408620" class="flex-1 min-w-[110px] px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold text-xs sm:text-sm text-center transition-colors">
+                  Call Now
+                </a>
+                <a href="https://wa.me/919420408620" target="_blank" rel="noopener noreferrer" class="flex-1 min-w-[110px] px-3.5 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-amber-200 border border-amber-400/30 font-semibold text-xs sm:text-sm text-center transition-colors">
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <!-- Instagram Handles Card -->
+            <div class="rounded-2xl editorial-card p-5 space-y-3">
+              <div class="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+                Instagram
+              </div>
+
+              <div class="flex items-center justify-between gap-2 py-1.5 border-b border-zinc-800/80">
+                <a href="https://instagram.com/ayan_x_uzumki" target="_blank" rel="noopener noreferrer" class="text-sm sm:text-base font-semibold text-amber-300 hover:text-amber-200 transition-colors">
+                  @ayan_x_uzumki
+                </a>
+                <button type="button" data-copy="@ayan_x_uzumki" data-label="Instagram (@ayan_x_uzumki)" class="copy-btn px-3 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-xs font-medium transition-colors">
+                  Copy
+                </button>
+              </div>
+
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <a href="https://instagram.com/ayan__x_ayxn" target="_blank" rel="noopener noreferrer" class="text-sm sm:text-base font-semibold text-amber-300 hover:text-amber-200 transition-colors">
+                  @ayan__x_ayxn
+                </a>
+                <button type="button" data-copy="@ayan__x_ayxn" data-label="Instagram (@ayan__x_ayxn)" class="copy-btn px-3 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-xs font-medium transition-colors">
+                  Copy
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER -->
+  <footer class="border-t border-zinc-800/80 bg-zinc-950 py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-zinc-400">
+      <div>
+        &copy; <span id="footer-year">2026</span> <strong class="text-white">AyanX Brands</strong>. Founded by Ayan Riyaj Mahat. All rights reserved.
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 text-zinc-300">
+        <a href="mailto:ayanriyajmahat@gmail.com" class="hover:text-amber-300 transition-colors">ayanriyajmahat@gmail.com</a>
+        <span class="text-zinc-600">&bull;</span>
+        <a href="tel:9420408620" class="hover:text-amber-300 transition-colors">9420408620</a>
+        <span class="text-zinc-600">&bull;</span>
+        <a href="https://instagram.com/ayan_x_uzumki" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition-colors">@ayan_x_uzumki</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Update copyright year
+      const yearEl = document.getElementById('footer-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Toast helper
+      const toastEl = document.getElementById('toast-notification');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        if (!toastEl) return;
+        toastEl.textContent = msg;
+        toastEl.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.add('hidden');
+        }, 2500);
+      }
+
+      // Copy helper compatible with embedded previews
+      function copyValue(text, label) {
+        try {
+          const input = document.createElement('textarea');
+          input.value = text;
+          input.setAttribute('readonly', '');
+          input.style.position = 'fixed';
+          input.style.opacity = '0';
+          document.body.appendChild(input);
+          input.select();
+          document.execCommand('copy');
+          document.body.removeChild(input);
+          showToast(`${label} copied: ${text}`);
+        } catch (err) {
+          showToast(`Please copy manually: ${text}`);
+        }
+      }
+
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-copy') || '';
+          const label = btn.getAttribute('data-label') || 'Details';
+          copyValue(val, label);
+        });
+      });
+
+      // Creator Deal Inquiry Form handling
+      const form = document.getElementById('deal-inquiry-form');
+      const errorBox = document.getElementById('form-error');
+      const confirmBox = document.getElementById('form-confirmation');
+      const summaryText = document.getElementById('confirmation-summary');
+      const copyInquiryBtn = document.getElementById('copy-inquiry-btn');
+      const waLink = document.getElementById('wa-inquiry-link');
+      const sendWaBtn = document.getElementById('send-whatsapp-btn');
+
+      let preparedSummary = '';
+
+      function buildInquiryData() {
+        errorBox.classList.add('hidden');
+        const name = document.getElementById('creator-name').value.trim();
+        const contact = document.getElementById('creator-contact').value.trim();
+        const channel = document.getElementById('creator-channel').value.trim();
+        const nicheSub = document.getElementById('creator-niche-sub').value.trim();
+        const notes = document.getElementById('creator-message').value.trim();
+
+        if (!name || !contact || !channel || !nicheSub) {
+          errorBox.textContent = 'Please fill in your Name, Email or WhatsApp, YouTube Channel Name / Link, and Niche / Subscriber Range.';
+          errorBox.classList.remove('hidden');
+          return null;
+        }
+
+        const lines = [
+          'Hello AyanX Brands (Ayan Riyaj Mahat), I am inquiring about brand deals for my YouTube channel:',
+          `Name: ${name}`,
+          `Contact: ${contact}`,
+          `Channel: ${channel}`,
+          `Niche / Subscribers: ${nicheSub}`
+        ];
+
+        if (notes) {
+          lines.push(`Notes: ${notes}`);
+        }
+
+        return {
+          name,
+          channel,
+          summary: lines.join('\n')
+        };
+      }
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = buildInquiryData();
+        if (!data) return;
+
+        preparedSummary = data.summary;
+        const encoded = encodeURIComponent(preparedSummary);
+        waLink.href = `https://wa.me/919420408620?text=${encoded}`;
+        summaryText.textContent = `Thank you, ${data.name}. Your brand deal request for "${data.channel}" is ready. You can copy the summary or send it directly to 9420408620 on WhatsApp.`;
+        confirmBox.classList.remove('hidden');
+      });
+
+      sendWaBtn.addEventListener('click', () => {
+        const data = buildInquiryData();
+        if (!data) return;
+
+        preparedSummary = data.summary;
+        const encoded = encodeURIComponent(preparedSummary);
+        const url = `https://wa.me/919420408620?text=${encoded}`;
+        waLink.href = url;
+        summaryText.textContent = `Thank you, ${data.name}. Your WhatsApp message for "${data.channel}" is ready.`;
+        confirmBox.classList.remove('hidden');
+        window.open(url, '_blank', 'noopener,noreferrer');
+      });
+
+      copyInquiryBtn.addEventListener('click', () => {
+        if (preparedSummary) {
+          copyValue(preparedSummary, 'Inquiry summary');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
